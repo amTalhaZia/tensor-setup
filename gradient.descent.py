@@ -30,7 +30,7 @@ with torch.no_grad():
     w -= lr * w.grad
 
 # 4. Zero out the gradients for the next round
-w.grad.zero_()  # Fixed typo: 'grad_zero()' -> 'grad.zero_()'
+w.grad.zero_() 
 
 print("\n--- After Update ---")
 print("w:", w.item())
